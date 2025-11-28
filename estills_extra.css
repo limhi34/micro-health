@@ -1,0 +1,17 @@
+/* Estilos extras para imágenes y el logo (migrado desde inline en el HTML) */
+
+.imagen { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+.imagen-responsiva { width: 100%; height: auto; object-fit: cover; }
+.hero-image { width: 420px; max-width: 48vw; }
+
+/* helper para la galería */
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+
+/* Posición del logo junto al nombre */
+.logo { display: flex; align-items: center; gap: 12px; }
+.brand-logo { height: 52px; width: auto; object-fit: contain; display: inline-block; }
+
+@media (max-width: 800px) {
+    .brand-logo { height: 44px; }
+    .hero-image { width: 320px; max-width: 60vw; }
+}
